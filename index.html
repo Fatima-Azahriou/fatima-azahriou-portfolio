@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#0b0d14" />
-  <meta name="description" content="Portfolio of Fatima Azahriou — Software Engineer building developer tools, database experiences, and AI engineering solutions." />
+  <meta name="description" content="Fatima Azahriou — Full-Stack Software Engineer with three years of experience at Oracle, building developer tools, database experiences and AI-powered features." />
   <title>Fatima Azahriou — Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -427,6 +427,20 @@
 
     .project .tags { margin-top: auto; }
 
+    .featured-project {
+      grid-column: 1 / -1;
+      border-color: rgba(167,139,250,.32);
+      background: linear-gradient(120deg,rgba(167,139,250,.09),transparent 70%),var(--panel);
+      min-height: 0;
+    }
+    .featured-project h3 { font-size: clamp(1.4rem, 3vw, 2rem); }
+    .project-links { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: 20px; }
+    .project-links a { color: var(--cyan); font-size: .86rem; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+    .project-links a:hover { color: var(--text); }
+    .project-links a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; border-radius: 3px; }
+    .project .contribution { color: var(--text); font-size: .85rem; }
+    .project .contribution strong { color: var(--accent); }
+
     .note {
       font-size: .82rem;
       color: #8f9aaf;
@@ -620,16 +634,15 @@
       <div>
         <div class="eyebrow">
           <span class="dot"></span>
-          <span class="mono">Software Engineer · Casablanca, Morocco</span>
+          <span class="mono">Full-Stack Software Engineer · Casablanca, Morocco</span>
         </div>
 
-        <h1>Building Tools<br>that make work<br><em>smarter.</em></h1>
+        <h1>Fatima Azahriou<br><em>Software Engineer.</em></h1>
 
         <p class="lead">
-          I'm Fatima Azahriou, a software engineer with experience building
-          developer tools and database experiences at Oracle. I enjoy turning
-          complex workflows into intuitive products and exploring how AI can
-          make software development more useful, reliable, and human-centered.
+          I build production software that makes complex developer workflows simpler.
+          With three years of experience at Oracle, I work across Java backends,
+          TypeScript and React interfaces, database tooling, and AI-powered developer experiences.
         </p>
 
         <div class="actions">
@@ -655,11 +668,19 @@
         <div class="stats">
           <div class="stat">
             <strong>3 years</strong>
-            <span>Building at Oracle</span>
+            <span>Engineering at Oracle</span>
           </div>
           <div class="stat">
             <strong>1M+</strong>
-            <span>Marketplace installs</span>
+            <span>Product marketplace installs</span>
+          </div>
+          <div class="stat">
+            <strong>150+</strong>
+            <span>Merge requests contributed</span>
+          </div>
+          <div class="stat">
+            <strong>160+</strong>
+            <span>Code reviews</span>
           </div>
         </div>
       </aside>
@@ -814,8 +835,8 @@
       <div class="timeline">
         <article class="job">
           <div class="jobtop">
-            <h3>Software Engineer II · Oracle</h3>
-            <span class="date">~3 YEARS</span>
+            <h3>Software Engineer · Oracle</h3>
+            <span class="date">3 YEARS · MOST RECENT TITLE: SOFTWARE ENGINEER II</span>
           </div>
 
           <p>
@@ -825,10 +846,12 @@
           </p>
 
           <ul>
-            <li>Contributed to product features across the extension, taking work through implementation and refinement.</li>
+            <li>Contributed 150+ merge requests and reviewed 160+ across database connections, data grids, database objects and AI capabilities.</li>
+            <li>Owned features from technical design and implementation through unit testing, regression testing, code review and delivery.</li>
             <li>Built Connection Folders to help users organize database connections, using Java, TypeScript, VS Code Extension APIs, and RESTful services.</li>
             <li>Designed and implemented drag-and-drop SQL generation, allowing users to drag database objects into a worksheet and generate CRUD statements.</li>
-            <li>Worked on AI engineering initiatives, broadening my experience in AI-driven software development.</li>
+            <li>Contributed to AI-assisted SQL and PL/SQL code review workflows, including presenting findings and actionable fixes.</li>
+            <li>Improved accessibility and collaborated with product managers and engineers on developer-facing functionality.</li>
           </ul>
         </article>
       </div>
@@ -844,68 +867,59 @@
       </div>
 
       <div class="projects">
-        <article class="project">
-          <span class="type">Developer tooling · Oracle</span>
-          <h3>Connection Folders</h3>
-          <p>
-            Made database connection management easier by introducing a
-            folder-based organization experience. Focused on connecting an
-            intuitive interface with the extension's underlying services.
-          </p>
+        <article class="project featured-project">
+          <span class="type">Featured professional product · Oracle</span>
+          <h3>Oracle SQL Developer for VS Code</h3>
+          <p>A database development extension for Visual Studio Code with over one million marketplace installs. It brings database connectivity, schema navigation, SQL editing and data management into the developer's editor.</p>
+          <p class="contribution"><strong>My role:</strong> Full-stack engineering across developer workflows, Java services, TypeScript/React interfaces, testing and product delivery as part of the Oracle engineering team.</p>
           <div class="tags">
-            <span class="tag">Java</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">VS Code API</span>
-            <span class="tag">REST</span>
+            <span class="tag">Java</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">VS Code API</span><span class="tag">REST APIs</span><span class="tag">Oracle Database</span>
           </div>
+          <div class="project-links">
+            <a href="https://marketplace.visualstudio.com/items?itemName=Oracle.sql-developer" target="_blank" rel="noopener noreferrer">Explore on VS Code Marketplace ↗</a>
+            <a href="https://www.oracle.com/database/sqldeveloper/vscode/" target="_blank" rel="noopener noreferrer">Official Oracle product ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <span class="type">Full-stack feature · Oracle</span>
+          <h3>Connection Folders</h3>
+          <p>Built a folder-based organization experience to help users manage database connections across environments. Owned the feature across backend services, persistence and the developer-facing interface.</p>
+          <div class="tags"><span class="tag">Java</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">REST APIs</span><span class="tag">VS Code API</span></div>
+          <div class="project-links"><a href="https://docs.oracle.com/en/database/oracle/sql-developer-vscode/26.3/sqdnx/using-folders-organize-connections.html" target="_blank" rel="noopener noreferrer">Official feature documentation ↗</a></div>
         </article>
 
         <article class="project">
           <span class="type">Developer experience · Oracle</span>
           <h3>Drag-and-drop SQL generation</h3>
-          <p>
-            Designed an interaction that turns a database object dragged into
-            a SQL worksheet into generated CRUD statements — reducing repetitive
-            work for database developers.
-          </p>
-          <div class="tags">
-            <span class="tag">TypeScript</span>
-            <span class="tag">VS Code API</span>
-            <span class="tag">SQL</span>
-            <span class="tag">UX</span>
-          </div>
+          <p>Designed and implemented an interaction that generates SELECT, INSERT, UPDATE and DELETE statements when database objects are dragged into a SQL worksheet, reducing repetitive work for developers.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">VS Code API</span><span class="tag">SQL</span></div>
+          <div class="project-links"><a href="https://docs.oracle.com/en/database/oracle/sql-developer-vscode/26.3/sqdnx/using-drag-and-drop-code-generation.html" target="_blank" rel="noopener noreferrer">Official feature documentation ↗</a></div>
         </article>
 
         <article class="project">
           <span class="type">AI engineering · Oracle</span>
-          <h3>AI engineering initiatives</h3>
-          <p>
-            Contributed to AI-related engineering work at Oracle, expanding my
-            experience at the intersection of software engineering and
-            artificial intelligence.
-          </p>
-          <div class="tags">
-            <span class="tag">AI engineering</span>
-            <span class="tag">Software engineering</span>
-            <span class="tag">Innovation</span>
-          </div>
+          <h3>AI-assisted SQL &amp; PL/SQL code review</h3>
+          <p>Contributed to AI-powered developer workflows that surface code review findings and actionable fixes inside the editor. Focused on integration, usability and validating the reliability of generated results.</p>
+          <div class="tags"><span class="tag">AI / LLM integration</span><span class="tag">Developer tools</span><span class="tag">Code review</span></div>
         </article>
 
         <article class="project">
-          <span class="type">Engineering mindset</span>
-          <h3>From workflow friction to product features</h3>
-          <p>
-            Across these projects, my focus has been to understand a developer
-            pain point, simplify the workflow, and deliver a feature that fits
-            naturally into the tools people already use.
-          </p>
-          <div class="tags">
-            <span class="tag">Problem solving</span>
-            <span class="tag">Product thinking</span>
-            <span class="tag">Ownership</span>
-          </div>
+          <span class="type">Quality engineering · Oracle</span>
+          <h3>Accessibility &amp; product quality</h3>
+          <p>Improved accessibility for developer-facing interfaces and contributed to product quality through automated tests, regression testing and peer code review.</p>
+          <div class="tags"><span class="tag">Accessibility</span><span class="tag">React</span><span class="tag">Testing</span></div>
+        </article>
+
+        <article class="project">
+          <span class="type">Personal project</span>
+          <h3>Developer portfolio &amp; recommendations</h3>
+          <p>A responsive personal website presenting my engineering experience and selected work, with a recommendation submission and moderation workflow powered by Supabase.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Supabase</span></div>
+          <div class="project-links"><a href="https://github.com/Fatima-Azahriou/fatima-azahriou-portfolio" target="_blank" rel="noopener noreferrer">View source code ↗</a></div>
         </article>
       </div>
+      <p class="note">Professional projects are team products. Links point to public product pages and documentation; proprietary source code is not shared.</p>
     </section>
 
     <section id="next">
