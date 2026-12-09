@@ -427,6 +427,8 @@
 
     .project .tags { margin-top: auto; }
 
+    [hidden] { display: none !important; }
+
     .featured-project {
       grid-column: 1 / -1;
       border-color: rgba(167,139,250,.32);
@@ -623,7 +625,7 @@
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#work">Work</a>
-        <a href="#recommendations">Recommendations</a>
+        <a href="#recommendations" hidden>Recommendations</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
@@ -954,7 +956,7 @@
       </div>
     </section>
 
-    <section id="recommendations">
+    <section id="recommendations" hidden>
       <div class="section-head">
         <div>
           <div class="mono">06 / Recommendations</div>
@@ -1038,7 +1040,7 @@
     <section id="contact">
       <div class="contact">
         <div>
-          <div class="mono">07 / Contact</div>
+          <div class="mono">06 / Contact</div>
           <h2>Let's build something useful.</h2>
           <p>Open to software engineering opportunities and conversations about developer tools and applied AI.</p>
         </div>
